@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0.0",
+  "manifest_id": "zerg-coding-public-components",
+  "owner": "HuffmanMainNode",
+  "ecosystem": "Zerg Coding",
+  "distribution_repository": "https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM",
+  "synchronization_policy": "allowlisted_public_upstream_snapshots",
+  "updated_at": "2026-12-17",
+  "components": [
+    {
+      "name": "ZERG-CODING-MASTER",
+      "upstream_url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER.git",
+      "upstream_web_url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER",
+      "role": "canonical_ecosystem_index_and_governance",
+      "visibility": "public",
+      "include_in_distribution": true,
+      "pinned_commit": null,
+      "synchronized_at": null
+    },
+    {
+      "name": "ZERG-CODING-STANDARD",
+      "upstream_url": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD.git",
+      "upstream_web_url": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD",
+      "role": "normative_engineering_specification",
+      "visibility": "public",
+      "include_in_distribution": true,
+      "pinned_commit": null,
+      "synchronized_at": null
+    },
+    {
+      "name": "ZERG-TASK-CONTRACTS",
+      "upstream_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS.git",
+      "upstream_web_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS",
+      "role": "machine_readable_task_and_handoff_contracts",
+      "visibility": "public",
+      "include_in_distribution": true,
+      "pinned_commit": null,
+      "synchronized_at": null
+    },
+    {
+      "name": "ZERG-HIVE-CORE",
+      "upstream_url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE.git",
+      "upstream_web_url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE",
+      "role": "local_orchestration_and_coordination_engine",
+      "visibility": "public",
+      "include_in_distribution": true,
+      "pinned_commit": null,
+      "synchronized_at": null
+    },
+    {
+      "name": "ZERG-WORKER-KIT",
+      "upstream_url": "https://github.com/HuffmanMainNode/ZERG-WORKER-KIT.git",
+      "upstream_web_url": "https://github.com/HuffmanMainNode/ZERG-WORKER-KIT",
+      "role": "portable_worker_roles_and_skill_manifests",
+      "visibility": "public",
+      "include_in_distribution": true,
+      "pinned_commit": null,
+      "synchronized_at": null
+    },
+    {
+      "name": "ZERG-OBSERVATORY",
+      "upstream_url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY.git",
+      "upstream_web_url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY",
+      "role": "execution_observability_and_evidence_ledger",
+      "visibility": "public",
+      "include_in_distribution": true,
+      "pinned_commit": null,
+      "synchronized_at": null
+    },
+    {
+      "name": "ZERG-SAFE-WORKSPACES",
+      "upstream_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES.git",
+      "upstream_web_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES",
+      "role": "workspace_isolation_and_change_control",
+      "visibility": "public",
+      "include_in_distribution": true,
+      "pinned_commit": null,
+      "synchronized_at": null
+    },
+    {
+      "name": "ZERG-RESOURCE-GOVERNOR",
+      "upstream_url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR.git",
+      "upstream_web_url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR",
+      "role": "resource_admission_and_backpressure",
+      "visibility": "public",
+      "include_in_distribution": true,
+      "pinned_commit": null,
+      "synchronized_at": null
+    },
+    {
+      "name": "ZERG-FEEDBACK-ENGINE",
+      "upstream_url": "https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE.git",
+      "upstream_web_url": "https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE",
+      "role": "human_feedback_and_regression_pipeline",
+      "visibility": "public",
+      "include_in_distribution": true,
+      "pinned_commit": null,
+      "synchronized_at": null
+    },
+    {
+      "name": "ZERG-STUDIO",
+      "upstream_url": "https://github.com/HuffmanMainNode/ZERG-STUDIO.git",
+      "upstream_web_url": "https://github.com/HuffmanMainNode/ZERG-STUDIO",
+      "role": "local_first_human_operator_control_surface",
+      "visibility": "public",
+      "include_in_distribution": true,
+      "pinned_commit": null,
+      "synchronized_at": null
+    },
+    {
+      "name": "ZERG-AGENT-CONTINUITY-CENTER",
+      "upstream_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER.git",
+      "upstream_web_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER",
+      "role": "agent_lifecycle_archive_recovery_and_retirement",
+      "visibility": "public",
+      "include_in_distribution": true,
+      "pinned_commit": null,
+      "synchronized_at": null
+    },
+    {
+      "name": "XQC-ZERG-CODING-PROFILE",
+      "upstream_url": "https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE.git",
+      "upstream_web_url": "https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE",
+      "role": "unofficial_public_source_workflow_research",
+      "visibility": "public",
+      "include_in_distribution": true,
+      "pinned_commit": null,
+      "synchronized_at": null
+    }
+  ],
+  "exclusions": [
+    {
+      "name": "ZERG-CODING-PRIVATE-MASTER",
+      "reason": "Private engineering continuity repository; explicitly excluded from public distribution and automation."
+    },
+    {
+      "name": "ZERG-CODING-ECOSYSTEM",
+      "reason": "This repository is the distribution host, not one of its own upstream components."
+    }
+  ],
+  "rules": [
+    "Only repositories explicitly listed in components may be cloned.",
+    "Every component must be public before its content is synchronized.",
+    "The upstream repository remains authoritative for its own source and history.",
+    "A snapshot must record the exact upstream commit SHA.",
+    "Synchronization must fail if an allowlisted upstream cannot be fetched.",
+    "No credentials, private repositories, or private continuity material may be copied into this repository."
+  ]
+}
