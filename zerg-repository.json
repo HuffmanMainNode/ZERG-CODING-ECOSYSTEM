@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "name": "ZERG-CODING-ECOSYSTEM",
+  "owner": "HuffmanMainNode",
+  "visibility": "public",
+  "repository_type": "ecosystem_distribution_and_integration",
+  "role": "unified_public_distribution_layer_for_independently_maintained_zerg_coding_components",
+  "upstream_of_components": false,
+  "authoritative_for": [
+    "ecosystem_distribution_manifest",
+    "synchronized_public_source_snapshots",
+    "cross_component_integration_documentation"
+  ],
+  "not_authoritative_for": [
+    "component_source_history",
+    "component_issue_tracking",
+    "component_release_decisions",
+    "ecosystem_governance"
+  ],
+  "capability_status": "initial_distribution_and_documentation_foundation",
+  "distribution_policy": "allowlisted_public_repositories_only",
+  "private_repository_inclusion": false,
+  "agent_entrypoints": [
+    "README.md",
+    "AGENTS.md",
+    "llms.txt",
+    "manifest/components.json",
+    "docs/ARCHITECTURE.md"
+  ],
+  "related_repositories": {
+    "master": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER",
+    "standard": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD"
+  }
+}
