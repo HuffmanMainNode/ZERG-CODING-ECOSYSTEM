@@ -1,0 +1,16 @@
+# Zerg Coding Ecosystem
+
+Unified public distribution and integration layer for the independently maintained Zerg Coding repositories.
+
+## Start
+- [README](README.md): purpose, boundaries, and entry point.
+- [Architecture](docs/ARCHITECTURE.md): repository topology and trust boundaries.
+- [Component catalog](docs/COMPONENT-CATALOG.md): public component responsibilities.
+- [Synchronization](docs/SYNCHRONIZATION.md): source snapshot generation and provenance.
+- [Integration model](docs/INTEGRATION.md): cross-component contracts and maturity limits.
+- [Component manifest](manifest/components.json): machine-readable public allowlist and pinned revisions.
+- [Agent instructions](AGENTS.md): operating constraints for coding agents.
+- [Repository descriptor](zerg-repository.json): machine-readable repository metadata.
+
+## Core rule
+This repository distributes snapshots of explicitly allowlisted public repositories. Upstream repositories remain authoritative. Private repositories are excluded. A snapshot is not proof of executable capability or interoperability.
