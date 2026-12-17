@@ -4,7 +4,7 @@
 
 The Zerg Coding Ecosystem repository brings the public Zerg Coding project family together in one place for discovery, review, download, and cross-component integration. It does not replace the component repositories or absorb their ownership.
 
-- **Unified access:** source snapshots of the public component repositories are collected under `components/`.
+- **Unified access:** the public component repositories are cataloged for source snapshot collection under `components/`.
 - **Independent development:** each component remains independently reviewable and maintainable in its original GitHub repository.
 - **Traceable provenance:** the component manifest records the upstream repository, synchronized commit, and synchronization time.
 - **Human-governed integration:** synchronization is explicit, inspectable, and does not grant components authority over one another.
@@ -22,7 +22,7 @@ The Zerg Coding Ecosystem repository brings the public Zerg Coding project famil
 
 This repository is the **unified public distribution and integration layer** for Zerg Coding. It is designed to make the public project family available from one clone, while retaining each component's original repository as its authoritative development and review location.
 
-The `components/` directory contains synchronized source snapshots. These snapshots are copies for convenience, not new upstreams. Each snapshot must identify the upstream URL and exact commit from which it was collected.
+The `components/` directory is the destination for synchronized source snapshots. The initial repository contains its instructions; the first synchronization run will populate the component directories. Snapshots are copies for convenience, not new upstreams. Each populated snapshot must identify the upstream URL and exact commit from which it was collected in `manifest/components.json`.
 
 ## What this repository is not
 
