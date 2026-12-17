@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM/blob/main/manifest/components.schema.json",
+  "title": "Zerg Public Component Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "manifest_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner": {
+      "const": "HuffmanMainNode"
+    },
+    "ecosystem": {
+      "const": "Zerg Coding"
+    },
+    "distribution_repository": {
+      "type": "string",
+      "format": "uri"
+    },
+    "synchronization_policy": {
+      "const": "allowlisted_public_upstream_snapshots"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "components": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "^[A-Z0-9-]+$"
+          },
+          "upstream_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "upstream_web_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "visibility": {
+            "const": "public"
+          },
+          "include_in_distribution": {
+            "const": true
+          },
+          "pinned_commit": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "synchronized_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "upstream_url",
+          "upstream_web_url",
+          "role",
+          "visibility",
+          "include_in_distribution",
+          "pinned_commit",
+          "synchronized_at"
+        ]
+      }
+    },
+    "exclusions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "name",
+          "reason"
+        ]
+      }
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "manifest_id",
+    "owner",
+    "ecosystem",
+    "distribution_repository",
+    "synchronization_policy",
+    "updated_at",
+    "components",
+    "exclusions",
+    "rules"
+  ]
+}
