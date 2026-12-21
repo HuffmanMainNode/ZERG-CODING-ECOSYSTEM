@@ -1,0 +1,18 @@
+{
+  "connection_id": "55555555-5555-4555-8555-555555555555",
+  "adapter_id": "example.local.adapter",
+  "provider": "local-example",
+  "runtime_kind": "LOCAL_PROCESS",
+  "endpoint_label": "Synthetic local runtime",
+  "model_id": "example-model",
+  "capabilities": [
+    "chat",
+    "tool_call_metadata"
+  ],
+  "permission_profile_id": "read-only-example",
+  "secret_reference": "not-configured-in-synthetic-example",
+  "network_access": "LOCAL_ONLY",
+  "connected_at": "2026-12-17T00:00:00Z",
+  "status": "CONFIGURED",
+  "schema_version": "0.1.0"
+}

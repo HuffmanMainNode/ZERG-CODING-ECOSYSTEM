@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/HuffmanMainNode/ZERG-CODING-MASTER/main/schemas/schema-catalog.schema.json",
+  "title": "Zerg Schema Catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "catalog_id": {
+      "const": "zerg-coding-schema-catalog"
+    },
+    "ecosystem": {
+      "const": "Zerg Coding"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "schema_format": {
+      "type": "string"
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "repository": {
+            "type": "string"
+          },
+          "repository_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "schema_path": {
+            "type": "string"
+          },
+          "schema_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "declared_contract_version": {
+            "type": "string"
+          },
+          "example_path": {
+            "type": "string"
+          },
+          "example_url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "repository",
+          "repository_url",
+          "schema_path",
+          "schema_url",
+          "declared_contract_version",
+          "example_path",
+          "example_url"
+        ]
+      }
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "catalog_id",
+    "ecosystem",
+    "updated_at",
+    "schema_format",
+    "entries",
+    "rules"
+  ]
+}

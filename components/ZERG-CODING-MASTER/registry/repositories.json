@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "zerg-coding-repository-registry",
+  "owner": "HuffmanMainNode",
+  "ecosystem": "Zerg Coding",
+  "updated_at": "2026-12-17",
+  "entries": [
+    {
+      "name": "ZERG-CODING-MASTER",
+      "url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER/blob/main/zerg-repository.json",
+      "role": "public_ecosystem_index_and_governance",
+      "visibility": "public",
+      "capability_status": "documentation_and_architecture_foundation",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "ZERG-CODING-PRIVATE-MASTER",
+      "url": "https://github.com/HuffmanMainNode/ZERG-CODING-PRIVATE-MASTER",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-CODING-PRIVATE-MASTER/blob/main/zerg-repository.json",
+      "role": "private_engineering_continuity_archive",
+      "visibility": "private",
+      "capability_status": "private_documentation_and_checkpoint_foundation",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "ZERG-CODING-STANDARD",
+      "url": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD/blob/main/zerg-repository.json",
+      "role": "normative_engineering_specification",
+      "visibility": "public",
+      "capability_status": "draft_specification_v0.1.0",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "ZERG-TASK-CONTRACTS",
+      "url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/blob/main/zerg-repository.json",
+      "role": "machine_readable_task_and_handoff_contracts",
+      "visibility": "public",
+      "capability_status": "schema_draft",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "ZERG-HIVE-CORE",
+      "url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/blob/main/zerg-repository.json",
+      "role": "local_orchestration_and_coordination_engine",
+      "visibility": "public",
+      "capability_status": "architecture_and_interface_definition",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "ZERG-WORKER-KIT",
+      "url": "https://github.com/HuffmanMainNode/ZERG-WORKER-KIT",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/blob/main/zerg-repository.json",
+      "role": "portable_worker_roles_and_skill_manifests",
+      "visibility": "public",
+      "capability_status": "taxonomy_and_schema_foundation",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "ZERG-OBSERVATORY",
+      "url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY/blob/main/zerg-repository.json",
+      "role": "execution_observability_and_evidence_ledger",
+      "visibility": "public",
+      "capability_status": "event_taxonomy_and_data_model_proposal",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "ZERG-SAFE-WORKSPACES",
+      "url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/blob/main/zerg-repository.json",
+      "role": "workspace_isolation_and_change_control",
+      "visibility": "public",
+      "capability_status": "architecture_and_policy_requirements",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "ZERG-RESOURCE-GOVERNOR",
+      "url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR/blob/main/zerg-repository.json",
+      "role": "resource_admission_and_backpressure",
+      "visibility": "public",
+      "capability_status": "policy_and_interface_proposal",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "ZERG-FEEDBACK-ENGINE",
+      "url": "https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE/blob/main/zerg-repository.json",
+      "role": "human_feedback_and_regression_pipeline",
+      "visibility": "public",
+      "capability_status": "workflow_and_data_model_proposal",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "ZERG-STUDIO",
+      "url": "https://github.com/HuffmanMainNode/ZERG-STUDIO",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-STUDIO/blob/main/zerg-repository.json",
+      "role": "local_first_human_operator_control_surface",
+      "visibility": "public",
+      "capability_status": "product_architecture_proposal",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "XQC-ZERG-CODING-PROFILE",
+      "url": "https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE",
+      "descriptor_url": "https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE/blob/main/zerg-repository.json",
+      "role": "unofficial_public_source_workflow_research",
+      "visibility": "public",
+      "capability_status": "research_registry_and_protocol_candidates",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "ZERG-AGENT-CONTINUITY-CENTER",
+      "url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/zerg-repository.json",
+      "role": "agent_lifecycle_archive_recovery_and_retirement",
+      "visibility": "public",
+      "capability_status": "specification_and_schema_foundation",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json"]
+    },
+    {
+      "name": "ZERG-CODING-ECOSYSTEM",
+      "url": "https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM",
+      "descriptor_url": "https://github.com/HuffmanMainNode/ZERG-CODING-ECOSYSTEM/blob/main/zerg-repository.json",
+      "role": "unified_public_distribution_and_integration_layer",
+      "visibility": "public",
+      "capability_status": "initial_distribution_and_documentation_foundation",
+      "agent_entrypoints": ["README.md", "AGENTS.md", "llms.txt", "zerg-repository.json", "manifest/components.json"]
+    }
+  ],
+  "registry_rules": [
+    "This registry describes repository roles; it is not an authorization grant.",
+    "The repository-local zerg-repository.json is the detailed descriptor.",
+    "Private repositories are not public implementation dependencies.",
+    "Capability status must be updated only with supporting source or test evidence."
+  ]
+}

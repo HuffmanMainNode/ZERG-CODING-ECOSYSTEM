@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "Zerg Coding",
+  "repository": "ZERG-SAFE-WORKSPACES",
+  "canonical_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES",
+  "owner": "HuffmanMainNode",
+  "visibility": "public",
+  "role": "workspace_isolation_and_change_control",
+  "capability_status": "IMPLEMENTED",
+  "summary": "Local workspace provisioning, filtered source views, Docker-based isolated execution, write-scope mounts, post-execution scope audit, and patch export.",
+  "provides": [
+    "workspace_lifecycle",
+    "isolation_levels",
+    "patch_scope_validation",
+    "snapshot_and_rollback_model",
+    "workspace_provisioning",
+    "filtered_worker_view",
+    "docker_isolation_policy",
+    "write_scope_bind_mounts",
+    "post_execution_scope_audit",
+    "patch_export",
+    "container_timeout_recovery",
+    "workspace_cli",
+    "workspace_manifest_schema",
+    "manifest_schema_validation",
+    "filtered_read_scope",
+    "forbidden_path_filtering"
+  ],
+  "consumes": [
+    "task_contract_permissions",
+    "repository_base_commit",
+    "runtime_security_controls"
+  ],
+  "related_repositories": [
+    {
+      "name": "ZERG-HIVE-CORE",
+      "url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE"
+    },
+    {
+      "name": "ZERG-TASK-CONTRACTS",
+      "url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS"
+    },
+    {
+      "name": "ZERG-OBSERVATORY",
+      "url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY"
+    },
+    {
+      "name": "ZERG-RESOURCE-GOVERNOR",
+      "url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR"
+    }
+  ],
+  "invariants": [
+    "git_worktree_is_not_sandbox",
+    "path_scope_enforced_externally",
+    "secrets_not_in_worker_workspace_by_default",
+    "integration_is_gated"
+  ],
+  "agent_entrypoints": [
+    "README.md",
+    "AGENTS.md",
+    "llms.txt",
+    "docs/ARCHITECTURE.md"
+  ],
+  "status_vocabulary": [
+    "PROPOSED",
+    "SPECIFIED",
+    "IMPLEMENTED",
+    "TESTED",
+    "RELEASED"
+  ],
+  "notes": [
+    "This descriptor is descriptive metadata, not an authorization grant.",
+    "Actual implementation and test status must be verified from source and evidence.",
+    "Execution requires Docker and ZERG-RESOURCE-GOVERNOR; missing prerequisites fail closed.",
+    "Only deny-all networking is supported.",
+    "No native Windows AppContainer or Linux Landlock/bubblewrap backend is implemented.",
+    "Do not claim TESTED or RELEASED until live Docker adversarial tests pass."
+  ],
+  "test_evidence": {
+    "unit_tests": "23 passed in hosted GitHub Actions",
+    "cli_smoke_test": "workspace create, filtered view, scoped modification, patch audit and SHA-256 export passed locally",
+    "hosted_ci": "passed",
+    "live_docker_integration": "not_run_in_current_environment",
+    "adversarial_container_escape_tests": "not_run",
+    "candidate_patch_application": "implemented and tested"
+  }
+}

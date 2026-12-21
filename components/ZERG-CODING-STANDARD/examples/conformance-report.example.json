@@ -1,0 +1,29 @@
+{
+  "report_id": "11111111-1111-4111-8111-111111111111",
+  "zcs_version": "0.1.0",
+  "implementation_name": "Synthetic Example",
+  "implementation_version": "0.0.0-example",
+  "assessment_date": "2026-12-17T00:00:00Z",
+  "maturity_level": "ZCS-0",
+  "requirements": [
+    {
+      "requirement_id": "ZCS-CORE-001",
+      "status": "NOT_ASSESSED",
+      "notes": "Synthetic record only."
+    }
+  ],
+  "environment": {
+    "kind": "example"
+  },
+  "tests": [
+    {
+      "test_id": "CONFORMANCE-001",
+      "result": "NOT_RUN"
+    }
+  ],
+  "limitations": [
+    "Synthetic example. No implementation was tested."
+  ],
+  "reviewer": "example-only",
+  "schema_version": "0.1.0"
+}

@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "zerg-coding-schema-catalog",
+  "ecosystem": "Zerg Coding",
+  "updated_at": "2026-12-17",
+  "schema_format": "JSON Schema Draft 2020-12 unless the referenced schema declares otherwise",
+  "entries": [
+    {
+      "repository": "ZERG-CODING-MASTER",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER",
+      "schema_path": "schemas/repository-registry.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER/blob/main/schemas/repository-registry.schema.json",
+      "declared_contract_version": "1.0.0",
+      "example_path": "registry/repositories.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER/blob/main/registry/repositories.json"
+    },
+    {
+      "repository": "ZERG-CODING-MASTER",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER",
+      "schema_path": "schemas/repository-descriptor.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER/blob/main/schemas/repository-descriptor.schema.json",
+      "declared_contract_version": "1.0.0",
+      "example_path": "zerg-repository.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER/blob/main/zerg-repository.json"
+    },
+    {
+      "repository": "ZERG-CODING-STANDARD",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD",
+      "schema_path": "schemas/conformance-report.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD/blob/main/schemas/conformance-report.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/conformance-report.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD/blob/main/examples/conformance-report.example.json"
+    },
+    {
+      "repository": "ZERG-TASK-CONTRACTS",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS",
+      "schema_path": "schemas/task-contract.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/blob/main/schemas/task-contract.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/task-contract.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/blob/main/examples/task-contract.example.json"
+    },
+    {
+      "repository": "ZERG-TASK-CONTRACTS",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS",
+      "schema_path": "schemas/handoff.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/blob/main/schemas/handoff.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/handoff.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/blob/main/examples/handoff.example.json"
+    },
+    {
+      "repository": "ZERG-HIVE-CORE",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE",
+      "schema_path": "schemas/worker-registration.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/blob/main/schemas/worker-registration.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/worker-registration.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/blob/main/examples/worker-registration.example.json"
+    },
+    {
+      "repository": "ZERG-HIVE-CORE",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE",
+      "schema_path": "schemas/task-state-event.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/blob/main/schemas/task-state-event.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/task-state-event.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE/blob/main/examples/task-state-event.example.json"
+    },
+    {
+      "repository": "ZERG-WORKER-KIT",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-WORKER-KIT",
+      "schema_path": "schemas/skill-manifest.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/blob/main/schemas/skill-manifest.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/independent-reviewer.skill.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-WORKER-KIT/blob/main/examples/independent-reviewer.skill.json"
+    },
+    {
+      "repository": "ZERG-OBSERVATORY",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY",
+      "schema_path": "schemas/event-envelope.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY/blob/main/schemas/event-envelope.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/event-envelope.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY/blob/main/examples/event-envelope.example.json"
+    },
+    {
+      "repository": "ZERG-OBSERVATORY",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY",
+      "schema_path": "schemas/evidence-claim.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY/blob/main/schemas/evidence-claim.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/evidence-claim.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY/blob/main/examples/evidence-claim.example.json"
+    },
+    {
+      "repository": "ZERG-SAFE-WORKSPACES",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES",
+      "schema_path": "schemas/workspace-manifest.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/blob/main/schemas/workspace-manifest.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/workspace-manifest.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/blob/main/examples/workspace-manifest.example.json"
+    },
+    {
+      "repository": "ZERG-SAFE-WORKSPACES",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES",
+      "schema_path": "schemas/patch-review.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/blob/main/schemas/patch-review.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/patch-review.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/blob/main/examples/patch-review.example.json"
+    },
+    {
+      "repository": "ZERG-RESOURCE-GOVERNOR",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR",
+      "schema_path": "schemas/resource-policy.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR/blob/main/schemas/resource-policy.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/resource-policy.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR/blob/main/examples/resource-policy.example.json"
+    },
+    {
+      "repository": "ZERG-RESOURCE-GOVERNOR",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR",
+      "schema_path": "schemas/admission-decision.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR/blob/main/schemas/admission-decision.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/admission-decision.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR/blob/main/examples/admission-decision.example.json"
+    },
+    {
+      "repository": "ZERG-FEEDBACK-ENGINE",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE",
+      "schema_path": "schemas/feedback-record.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE/blob/main/schemas/feedback-record.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/feedback-record.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE/blob/main/examples/feedback-record.example.json"
+    },
+    {
+      "repository": "ZERG-STUDIO",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-STUDIO",
+      "schema_path": "schemas/runtime-connection.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-STUDIO/blob/main/schemas/runtime-connection.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/runtime-connection.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-STUDIO/blob/main/examples/runtime-connection.example.json"
+    },
+    {
+      "repository": "ZERG-STUDIO",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-STUDIO",
+      "schema_path": "schemas/operator-approval.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-STUDIO/blob/main/schemas/operator-approval.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/operator-approval.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-STUDIO/blob/main/examples/operator-approval.example.json"
+    },
+    {
+      "repository": "XQC-ZERG-CODING-PROFILE",
+      "repository_url": "https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE",
+      "schema_path": "schemas/research-evidence.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE/blob/main/schemas/research-evidence.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/research-evidence.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE/blob/main/examples/research-evidence.example.json"
+    },
+    {
+      "repository": "ZERG-AGENT-CONTINUITY-CENTER",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER",
+      "schema_path": "schemas/agent-record.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/schemas/agent-record.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/agent-record.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/examples/agent-record.example.json"
+    },
+    {
+      "repository": "ZERG-AGENT-CONTINUITY-CENTER",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER",
+      "schema_path": "schemas/execution-instance.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/schemas/execution-instance.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/execution-instance.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/examples/execution-instance.example.json"
+    },
+    {
+      "repository": "ZERG-AGENT-CONTINUITY-CENTER",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER",
+      "schema_path": "schemas/checkpoint.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/schemas/checkpoint.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/checkpoint.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/examples/checkpoint.example.json"
+    },
+    {
+      "repository": "ZERG-AGENT-CONTINUITY-CENTER",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER",
+      "schema_path": "schemas/continuity-event.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/schemas/continuity-event.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/continuity-event.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/examples/continuity-event.example.json"
+    },
+    {
+      "repository": "ZERG-AGENT-CONTINUITY-CENTER",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER",
+      "schema_path": "schemas/restoration-assessment.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/schemas/restoration-assessment.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/restoration-assessment.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/examples/restoration-assessment.example.json"
+    },
+    {
+      "repository": "ZERG-AGENT-CONTINUITY-CENTER",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER",
+      "schema_path": "schemas/retirement-record.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/schemas/retirement-record.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "examples/retirement-record.example.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/blob/main/examples/retirement-record.example.json"
+    },
+    {
+      "repository": "ZERG-TASK-CONTRACTS",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS",
+      "schema_path": "schemas/verification-receipt.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/blob/main/schemas/verification-receipt.schema.json",
+      "declared_contract_version": "0.1.0",
+      "example_path": "tests/fixtures/verification-receipt.schema-valid-only.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS/blob/main/tests/fixtures/verification-receipt.schema-valid-only.json"
+    },
+    {
+      "repository": "ZERG-SAFE-WORKSPACES",
+      "repository_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES",
+      "schema_path": "src/zerg_workspaces/schemas/workspace-manifest.schema.json",
+      "schema_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/blob/main/src/zerg_workspaces/schemas/workspace-manifest.schema.json",
+      "declared_contract_version": "0.2.0",
+      "example_path": "tests/fixtures/workspace-manifest.schema-valid-only.json",
+      "example_url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES/blob/main/tests/fixtures/workspace-manifest.schema-valid-only.json"
+    }
+  ],
+  "rules": [
+    "The owning repository is authoritative for each schema.",
+    "Consumers must pin a schema version and must not silently coerce unknown states.",
+    "Examples are synthetic fixtures, not execution evidence.",
+    "Private schemas are intentionally excluded from this public catalog."
+  ]
+}

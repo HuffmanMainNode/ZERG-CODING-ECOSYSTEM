@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Zerg Studio Runtime Connection",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "connection_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "adapter_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provider": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime_kind": {
+      "enum": [
+        "LOCAL_PROCESS",
+        "LOCAL_SERVICE",
+        "REMOTE_API",
+        "CUSTOM"
+      ]
+    },
+    "endpoint_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "permission_profile_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "secret_reference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "network_access": {
+      "enum": [
+        "LOCAL_ONLY",
+        "ALLOWLIST",
+        "USER_APPROVED_REMOTE"
+      ]
+    },
+    "connected_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "enum": [
+        "CONFIGURED",
+        "CONNECTED",
+        "DEGRADED",
+        "DISCONNECTED",
+        "REVOKED"
+      ]
+    },
+    "last_health_check": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "schema_version": {
+      "const": "0.1.0"
+    }
+  },
+  "required": [
+    "schema_version",
+    "connection_id",
+    "adapter_id",
+    "runtime_kind",
+    "capabilities",
+    "network_access",
+    "status"
+  ],
+  "$id": "https://raw.githubusercontent.com/HuffmanMainNode/ZERG-STUDIO/main/schemas/runtime-connection.schema.json"
+}

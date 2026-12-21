@@ -1,0 +1,17 @@
+{
+  "retirement_id": "eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeee",
+  "worker_id": "agent-example-01",
+  "execution_instance_id": "exec-example-01",
+  "retired_at": "2026-12-17T00:00:00Z",
+  "reason": "TASK_COMPLETE",
+  "final_task_state": "COMPLETED_UNVERIFIED",
+  "preserved_artifact_refs": [
+    "artifacts/example.txt"
+  ],
+  "unresolved_task_refs": [],
+  "verification_state": "NOT_ASSESSED",
+  "retention_policy_id": "example-retention-policy",
+  "recorded_by": "example-orchestrator",
+  "notes": "Synthetic fixture only.",
+  "schema_version": "0.1.0"
+}

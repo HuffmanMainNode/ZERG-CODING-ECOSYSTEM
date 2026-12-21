@@ -1,0 +1,27 @@
+{
+  "feedback_id": "44444444-4444-4444-8444-444444444444",
+  "project_id": "example-project",
+  "source_type": "PLAYTEST",
+  "source_reference": "synthetic://feedback/example-01",
+  "captured_at": "2026-12-17T00:00:00Z",
+  "consent_scope": "synthetic-fixture",
+  "build_or_commit": "example-build-01",
+  "observation": "The sample screen did not display the expected status label.",
+  "interpretation": "Possible rendering or state-binding issue; not yet diagnosed.",
+  "confidence": 0.35,
+  "reproduction_steps": [
+    "Open the example screen.",
+    "Trigger the sample state transition."
+  ],
+  "affected_components": [
+    "example-ui"
+  ],
+  "severity": "LOW",
+  "privacy_classification": "PUBLIC",
+  "linked_task_ids": [
+    "example-task-01"
+  ],
+  "disposition": "NEEDS_CLARIFICATION",
+  "verification_refs": [],
+  "schema_version": "0.1.0"
+}

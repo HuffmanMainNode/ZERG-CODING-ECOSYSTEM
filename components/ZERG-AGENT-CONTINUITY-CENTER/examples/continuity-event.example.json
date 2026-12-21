@@ -1,0 +1,19 @@
+{
+  "schema_version": "0.1.0",
+  "event_id": "dddddddd-dddd-4ddd-8ddd-dddddddddddd",
+  "event_type": "REGISTERED",
+  "recorded_at": "2026-12-17T00:00:00Z",
+  "source_time": null,
+  "agent_id": "agent-example-01",
+  "execution_instance_id": "exec-example-01",
+  "task_ref": null,
+  "evidence_status": "OBSERVED",
+  "source_ref": "synthetic-fixture",
+  "previous_event_digest": null,
+  "event_digest": null,
+  "signature_ref": null,
+  "supersedes_event_id": null,
+  "payload": {
+    "synthetic": true
+  }
+}

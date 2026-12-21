@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agent Retirement Record",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "retirement_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "worker_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "execution_instance_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retired_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reason": {
+      "enum": [
+        "TASK_COMPLETE",
+        "CANCELLED",
+        "FAILED",
+        "REPLACED",
+        "RUNTIME_UNAVAILABLE",
+        "POLICY_DECISION",
+        "OTHER"
+      ]
+    },
+    "final_task_state": {
+      "type": "string",
+      "minLength": 1
+    },
+    "preserved_artifact_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "unresolved_task_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "verification_state": {
+      "enum": [
+        "VERIFIED",
+        "PARTIAL",
+        "NOT_ASSESSED",
+        "DISPUTED"
+      ]
+    },
+    "successor_execution_instance_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retention_policy_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recorded_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "const": "0.1.0"
+    }
+  },
+  "required": [
+    "schema_version",
+    "retirement_id",
+    "worker_id",
+    "execution_instance_id",
+    "retired_at",
+    "reason",
+    "final_task_state",
+    "preserved_artifact_refs",
+    "unresolved_task_refs",
+    "verification_state",
+    "retention_policy_id"
+  ],
+  "$id": "https://raw.githubusercontent.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/main/schemas/retirement-record.schema.json"
+}

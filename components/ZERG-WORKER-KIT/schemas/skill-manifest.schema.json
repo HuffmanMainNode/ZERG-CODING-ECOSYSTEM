@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Zerg Skill Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["skill_id", "version", "role", "purpose", "inputs", "outputs", "permissions", "failure_conditions", "verification", "zcs_compatibility"],
+  "properties": {
+    "skill_id": {"type": "string"},
+    "version": {"type": "string"},
+    "role": {"type": "string"},
+    "purpose": {"type": "string"},
+    "inputs": {"type": "array", "items": {"type": "string"}},
+    "outputs": {"type": "array", "items": {"type": "string"}},
+    "required_tools": {"type": "array", "items": {"type": "string"}},
+    "permissions": {"type": "array", "items": {"type": "string"}},
+    "prohibited_actions": {"type": "array", "items": {"type": "string"}},
+    "failure_conditions": {"type": "array", "items": {"type": "string"}},
+    "verification": {"type": "array", "items": {"type": "string"}},
+    "human_approval": {"type": "boolean"},
+    "zcs_compatibility": {"type": "array", "items": {"type": "string"}}
+  }
+}

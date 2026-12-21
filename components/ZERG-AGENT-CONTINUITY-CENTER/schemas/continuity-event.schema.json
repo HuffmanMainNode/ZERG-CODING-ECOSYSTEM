@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/schemas/continuity-event.schema.json",
+  "title": "Zerg Continuity Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "event_id", "event_type", "recorded_at", "agent_id", "execution_instance_id", "evidence_status", "payload"],
+  "properties": {
+    "schema_version": {"type": "string", "const": "0.1.0"},
+    "event_id": {"type": "string"},
+    "event_type": {"enum": ["REGISTERED", "ASSIGNED", "STARTED", "HEARTBEAT", "CHECKPOINTED", "BLOCKED", "INTERRUPTED", "HANDOFF", "RECOVERY_ASSESSED", "RESUMED_AS_NEW_INSTANCE", "VERIFIED", "RETIRED", "ARCHIVED", "CORRECTION"]},
+    "recorded_at": {"type": "string", "format": "date-time"},
+    "source_time": {"type": ["string", "null"], "format": "date-time"},
+    "agent_id": {"type": "string"},
+    "execution_instance_id": {"type": "string"},
+    "task_ref": {"type": ["string", "null"]},
+    "evidence_status": {"enum": ["CLAIMED", "OBSERVED", "VERIFIED", "NOT_ASSESSED", "DISPUTED"]},
+    "source_ref": {"type": ["string", "null"]},
+    "previous_event_digest": {"type": ["string", "null"]},
+    "event_digest": {"type": ["string", "null"]},
+    "signature_ref": {"type": ["string", "null"]},
+    "supersedes_event_id": {"type": ["string", "null"]},
+    "payload": {"type": "object"}
+  }
+}

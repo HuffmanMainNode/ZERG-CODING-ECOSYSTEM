@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "Zerg Coding",
+  "repository": "ZERG-STUDIO",
+  "canonical_url": "https://github.com/HuffmanMainNode/ZERG-STUDIO",
+  "owner": "HuffmanMainNode",
+  "visibility": "public",
+  "role": "local_first_human_operator_control_surface",
+  "capability_status": "product_architecture_proposal",
+  "summary": "Desktop interface for intent, runtime connections, worker visibility, budgets, approvals, evidence, feedback, and recovery.",
+  "provides": [
+    "operator_workflows",
+    "approval_surface",
+    "swarm_visibility_requirements",
+    "local_state_export_requirements"
+  ],
+  "consumes": [
+    "hive_core_api",
+    "observatory_events",
+    "governor_decisions",
+    "workspace_reviews",
+    "continuity_records"
+  ],
+  "related_repositories": [
+    {
+      "name": "ZERG-HIVE-CORE",
+      "url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE"
+    },
+    {
+      "name": "ZERG-OBSERVATORY",
+      "url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY"
+    },
+    {
+      "name": "ZERG-RESOURCE-GOVERNOR",
+      "url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR"
+    },
+    {
+      "name": "ZERG-SAFE-WORKSPACES",
+      "url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES"
+    },
+    {
+      "name": "ZERG-FEEDBACK-ENGINE",
+      "url": "https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE"
+    },
+    {
+      "name": "ZERG-AGENT-CONTINUITY-CENTER",
+      "url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER"
+    }
+  ],
+  "invariants": [
+    "no_mandatory_hosted_backend",
+    "no_mandatory_local_llm",
+    "human_approval_visible",
+    "network_actions_explicit"
+  ],
+  "agent_entrypoints": [
+    "README.md",
+    "AGENTS.md",
+    "llms.txt",
+    "docs/ARCHITECTURE.md"
+  ],
+  "status_vocabulary": [
+    "PROPOSED",
+    "SPECIFIED",
+    "IMPLEMENTED",
+    "TESTED",
+    "RELEASED"
+  ],
+  "notes": [
+    "This descriptor is descriptive metadata, not an authorization grant.",
+    "Actual implementation and test status must be verified from source and evidence."
+  ]
+}

@@ -1,0 +1,31 @@
+skill_id: zerg.skill.independent-reviewer
+version: 0.1.0
+role: verification
+purpose: Review a proposed change against its task contract and acceptance criteria without assuming the implementer's claims are true.
+inputs:
+  - task contract
+  - patch or artifact reference
+  - test evidence
+  - relevant architecture decisions
+outputs:
+  - findings with severity and evidence
+  - acceptance recommendation
+  - unresolved questions
+required_tools:
+  - read-only repository access
+permissions:
+  - read assigned review scope
+prohibited_actions:
+  - modify implementation under review
+  - access secrets
+  - declare a test passed without execution evidence
+failure_conditions:
+  - missing artifact
+  - missing acceptance criteria
+  - insufficient review context
+verification:
+  - cite exact files or test outputs
+  - distinguish defect, risk, and uncertainty
+human_approval: true
+zcs_compatibility:
+  - "0.1.x"

@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "Zerg Coding",
+  "repository": "XQC-ZERG-CODING-PROFILE",
+  "canonical_url": "https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE",
+  "owner": "HuffmanMainNode",
+  "visibility": "public",
+  "role": "unofficial_public_source_workflow_research",
+  "capability_status": "research_registry_and_protocol_candidates",
+  "summary": "Source-linked study of public xQc AI-assisted coding workflow; proposed protocol labels are local research constructs.",
+  "provides": [
+    "evidence_taxonomy",
+    "source_record_requirements",
+    "protocol_candidate_registry"
+  ],
+  "consumes": [
+    "original_public_sources",
+    "secondary_reporting",
+    "transcript_discovery_aids"
+  ],
+  "related_repositories": [
+    {
+      "name": "ZERG-CODING-MASTER",
+      "url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER"
+    },
+    {
+      "name": "ZERG-CODING-STANDARD",
+      "url": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD"
+    }
+  ],
+  "invariants": [
+    "no_affiliation_claim",
+    "observed_reported_inferred_proposed_separate",
+    "no_private_personal_data",
+    "copyright_respecting_summaries"
+  ],
+  "agent_entrypoints": [
+    "README.md",
+    "AGENTS.md",
+    "llms.txt",
+    "docs/ARCHITECTURE.md"
+  ],
+  "status_vocabulary": [
+    "PROPOSED",
+    "SPECIFIED",
+    "IMPLEMENTED",
+    "TESTED",
+    "RELEASED"
+  ],
+  "notes": [
+    "This descriptor is descriptive metadata, not an authorization grant.",
+    "Actual implementation and test status must be verified from source and evidence."
+  ]
+}

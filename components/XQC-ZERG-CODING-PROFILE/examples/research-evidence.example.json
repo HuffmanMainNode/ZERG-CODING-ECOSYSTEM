@@ -1,0 +1,22 @@
+{
+  "record_id": "66666666-6666-4666-8666-666666666666",
+  "candidate_id": "XQC-EXAMPLE-00",
+  "source_url": "https://example.invalid/public-source",
+  "source_title": "Synthetic Research Fixture",
+  "publisher": "Example Publisher",
+  "publication_date": "2026-12-17",
+  "retrieved_at": "2026-12-17T00:00:00Z",
+  "timecode": "00:00:00",
+  "transcript_origin": "NONE",
+  "evidence_class": "PROPOSED",
+  "observation": "Synthetic example only; not a claim about xQc.",
+  "confidence": 0,
+  "alternative_interpretations": [
+    "No factual interpretation is asserted."
+  ],
+  "engineering_implication": "Demonstrates record structure only.",
+  "proposed_response": "None.",
+  "copyright_notes": "Synthetic fixture; replace with properly sourced records only.",
+  "revision_history": [],
+  "schema_version": "0.1.0"
+}

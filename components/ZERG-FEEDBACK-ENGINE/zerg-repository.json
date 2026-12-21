@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "Zerg Coding",
+  "repository": "ZERG-FEEDBACK-ENGINE",
+  "canonical_url": "https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE",
+  "owner": "HuffmanMainNode",
+  "visibility": "public",
+  "role": "human_feedback_and_regression_pipeline",
+  "capability_status": "workflow_and_data_model_proposal",
+  "summary": "Provenance-preserving feedback ingestion, observation/interpretation separation, task conversion, and regression links.",
+  "provides": [
+    "feedback_record_model",
+    "observation_interpretation_pipeline",
+    "task_conversion_workflow",
+    "regression_traceability"
+  ],
+  "consumes": [
+    "human_feedback",
+    "build_and_commit_context",
+    "task_contracts",
+    "verification_results"
+  ],
+  "related_repositories": [
+    {
+      "name": "ZERG-STUDIO",
+      "url": "https://github.com/HuffmanMainNode/ZERG-STUDIO"
+    },
+    {
+      "name": "ZERG-TASK-CONTRACTS",
+      "url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS"
+    },
+    {
+      "name": "ZERG-OBSERVATORY",
+      "url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY"
+    }
+  ],
+  "invariants": [
+    "consent_and_minimization",
+    "preserve_original_observation",
+    "no_unmarked_inference",
+    "accepted_feedback_has_disposition"
+  ],
+  "agent_entrypoints": [
+    "README.md",
+    "AGENTS.md",
+    "llms.txt",
+    "docs/ARCHITECTURE.md"
+  ],
+  "status_vocabulary": [
+    "PROPOSED",
+    "SPECIFIED",
+    "IMPLEMENTED",
+    "TESTED",
+    "RELEASED"
+  ],
+  "notes": [
+    "This descriptor is descriptive metadata, not an authorization grant.",
+    "Actual implementation and test status must be verified from source and evidence."
+  ]
+}

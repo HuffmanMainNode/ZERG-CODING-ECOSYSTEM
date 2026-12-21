@@ -1,0 +1,54 @@
+# Zerg Hive Core Runtime
+
+A durable local scheduler for bounded, contract-governed worker execution.
+
+## Install
+
+Hive depends on the executable contract engine in ZERG-TASK-CONTRACTS. Install that package first:
+
+```bash
+python -m pip install /path/to/ZERG-TASK-CONTRACTS  # include the packaged VerificationReceipt schema
+python -m pip install .
+```
+
+## Initialize a project
+
+```bash
+zerg-hive init --root /path/to/repository --db .zerg/hive.sqlite3 --max-active-workers 4
+```
+
+## Register a worker and enqueue a contract
+
+```bash
+zerg-hive register-worker --worker-id worker-01 --role implementer --adapter codex-cli
+zerg-hive add --contract task.json
+zerg-hive claim --worker-id worker-01 --lease-seconds 120
+```
+
+A claim returns the contract, a one-time lease token, a lease ID, and expiry. Only the token hash is stored. The worker calls start, renews with heartbeat, and returns a result containing a lowercase SHA-256 patch digest.
+
+## Acceptance and recovery
+
+Returned tasks enter REVIEW_PENDING. They become ACCEPTED only when an Ed25519-signed verification receipt matches the task ID and patch digest, its signing-key fingerprint matches the supplied public key, and every required contract gate is present and successful. The worker cannot accept its own result. Hive validates receipt structure against the packaged canonical schema in ZERG-TASK-CONTRACTS before checking the Ed25519 signature.
+
+Expired leases become EXPIRED, not automatically requeued. Recovery requires explicit operator confirmation that the process has stopped and the workspace has been rolled back. Cancellation is cooperative: workers receive the cancellation request on heartbeat and must acknowledge only after stopping.
+
+## Implemented scheduler capabilities
+
+- SQLite WAL persistence with transactional state transitions.
+- Worker registration, role/adapter matching, and concurrency limits.
+- Dependency graph cycle detection and dependency-based readiness.
+- Lease tokens, expiry, heartbeat, and attempt lineage.
+- Pre-dispatch write-path validation and active write-conflict prevention through ZERG-TASK-CONTRACTS.
+- Cancellation, explicit recovery, and signed verification-receipt acceptance.
+- Local operational event history.
+
+## Security and completion boundaries
+
+Hive does not start arbitrary worker commands. Runtime adapters must claim tasks and execute them through Safe Workspaces and Resource Governor.
+
+Hive does not provide OS filesystem/network isolation, provider token/cost metering, an autonomous worker daemon, or an independent verification engine. The local SQLite event table is not a tamper-evident Observatory ledger. Signed receipt acceptance verifies a receipt; it does not itself perform the verification. Those distinctions are intentional and remain release blockers.
+
+## Current status
+
+The scheduler library and CLI are implemented. The local unit suite passed 17 tests, and a CLI lifecycle smoke test reached ACCEPTED using a synthetic signed receipt. Hosted CI is pending confirmation. This is not a v1.0 or ZCS-3 release claim.

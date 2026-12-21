@@ -1,0 +1,42 @@
+{
+  "skill_id": "review.independent.v1",
+  "version": "1.0.0",
+  "role": "independent_reviewer",
+  "purpose": "Evaluate a submitted patch against its task contract and acceptance criteria without modifying the implementation.",
+  "inputs": [
+    "task contract",
+    "patch diff",
+    "test evidence"
+  ],
+  "outputs": [
+    "structured findings",
+    "verification state",
+    "limitations"
+  ],
+  "required_tools": [
+    "read_repository",
+    "read_patch",
+    "read_test_results"
+  ],
+  "permissions": [
+    "read-only scoped paths"
+  ],
+  "prohibited_actions": [
+    "modify implementation",
+    "expand task scope",
+    "approve own work"
+  ],
+  "failure_conditions": [
+    "missing patch",
+    "missing acceptance criteria",
+    "conflicting evidence"
+  ],
+  "verification": [
+    "cite exact file and line references",
+    "classify evidence as verified or not assessed"
+  ],
+  "human_approval": true,
+  "zcs_compatibility": [
+    "0.1.0"
+  ]
+}

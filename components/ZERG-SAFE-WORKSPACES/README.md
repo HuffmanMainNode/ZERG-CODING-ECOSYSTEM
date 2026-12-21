@@ -1,0 +1,47 @@
+# Zerg Safe Workspaces Runtime
+
+Local workspace provisioning, filtered source views, Docker execution, and patch-scope auditing.
+
+## Install
+
+Install the contract validator and resource supervisor first:
+
+```bash
+python -m pip install /path/to/ZERG-TASK-CONTRACTS
+python -m pip install /path/to/ZERG-RESOURCE-GOVERNOR
+python -m pip install .
+```
+
+## Create a workspace
+
+The source repository must be a clean Git working tree. Hive and workspace state are stored outside the source repository. The manager creates a separate local clone and a filtered worker view containing only declared read/write scopes. The view excludes .git and forbidden paths.
+
+```bash
+zerg-ws create --repo /path/to/repository --contract task.json
+```
+
+## Execute in Docker
+
+Docker Engine/Desktop must be available. The image must already exist locally, be pinned by digest, and declare a non-root USER. Automatic image pulls are disabled.
+
+```bash
+zerg-ws exec --ws WORKSPACE_UUID --image python:3.11@sha256:REPLACE_WITH_VERIFIED_DIGEST --max-wall-seconds 300 --memory-mb 768 --cpus 1 -- python -m pytest -q
+```
+
+The container uses network none, a read-only root filesystem, dropped capabilities, no-new-privileges, a PID ceiling, CPU/memory cgroup limits, and a read-only workspace mount with only declared write scopes mounted read-write. The host process is supervised by zerg-gov. On timeout, the recorded container ID is explicitly terminated and checked before the workspace can be audited.
+
+## Audit and export
+
+```bash
+zerg-ws diff --ws WORKSPACE_UUID
+zerg-ws inspect --ws WORKSPACE_UUID
+zerg-ws recover --ws WORKSPACE_UUID
+```
+
+A passing audit exports a binary-capable Git patch and records its SHA-256 digest. Manager state is validated against the packaged Draft 2020-12 workspace-manifest schema. Out-of-scope changes, forbidden-path creation, and symlink creation reject the workspace. The source repository is never modified; the patch is retained in the workspace state directory for separate review.
+
+## Platform and enforcement limits
+
+This runtime currently implements Docker-based execution, which can run through Docker Desktop on Windows or Docker Engine on Linux/macOS. Docker must be configured and available on the host. There is no native Windows AppContainer or Linux Landlock/bubblewrap backend in this release. If Docker or zerg-gov is missing, execution fails closed. Network allowlists are not supported; only deny-all is accepted.
+
+Docker execution has not yet been exercised against a live Docker daemon in CI. The unit suite tests provisioning, filtering, patch export, scope rejection, recovery logic, and the generated Docker security policy. Do not treat a passing unit suite as proof of a host/container escape test.

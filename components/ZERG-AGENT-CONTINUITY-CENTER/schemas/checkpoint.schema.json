@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/schemas/checkpoint.schema.json",
+  "title": "Zerg Continuity Checkpoint",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "checkpoint_id", "agent_id", "execution_instance_id", "captured_at", "task_state", "artifact_manifest", "integrity"],
+  "properties": {
+    "schema_version": {"type": "string", "const": "0.1.0"},
+    "checkpoint_id": {"type": "string"},
+    "agent_id": {"type": "string"},
+    "execution_instance_id": {"type": "string"},
+    "captured_at": {"type": "string", "format": "date-time"},
+    "task_state": {"type": "object", "required": ["task_ref", "state", "completed", "remaining", "blockers"], "properties": {"task_ref": {"type": "string"}, "state": {"enum": ["NOT_STARTED", "IN_PROGRESS", "BLOCKED", "COMPLETED_UNVERIFIED", "VERIFIED"]}, "completed": {"type": "array", "items": {"type": "string"}}, "remaining": {"type": "array", "items": {"type": "string"}}, "blockers": {"type": "array", "items": {"type": "string"}}, "unresolved_questions": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false},
+    "decision_refs": {"type": "array", "items": {"type": "string"}},
+    "artifact_manifest": {"type": "array", "items": {"type": "object", "required": ["reference", "digest", "digest_algorithm"], "properties": {"reference": {"type": "string"}, "digest": {"type": "string"}, "digest_algorithm": {"type": "string"}, "media_type": {"type": ["string", "null"]}}, "additionalProperties": false}},
+    "external_side_effects": {"type": "array", "items": {"type": "object", "required": ["description", "status"], "properties": {"description": {"type": "string"}, "status": {"enum": ["CONFIRMED", "NOT_CONFIRMED", "UNKNOWN", "RECONCILED"]}}}},
+    "integrity": {"type": "object", "required": ["status"], "properties": {"status": {"enum": ["VERIFIED", "MISMATCH", "NOT_CHECKED"]}, "manifest_digest": {"type": ["string", "null"]}, "signature_ref": {"type": ["string", "null"]}}, "additionalProperties": false}
+  }
+}

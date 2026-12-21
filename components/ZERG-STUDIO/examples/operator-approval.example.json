@@ -1,0 +1,13 @@
+{
+  "approval_id": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+  "operator_id": "operator-example",
+  "action_type": "integrate_patch",
+  "target_id": "patch-example-01",
+  "scope_summary": "Synthetic patch integration request.",
+  "decision": "DEFER",
+  "decided_at": "2026-12-17T00:00:00Z",
+  "policy_version": "0.1.0",
+  "reason": "Synthetic fixture; no real approval granted.",
+  "confirmation_method": "example-only",
+  "schema_version": "0.1.0"
+}

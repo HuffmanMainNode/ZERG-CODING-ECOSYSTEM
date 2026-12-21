@@ -1,0 +1,19 @@
+{
+  "assessment_id": "77777777-7777-4777-8777-777777777777",
+  "prior_execution_instance_id": "exec-example-old",
+  "checkpoint_id": "checkpoint-example-01",
+  "assessed_at": "2026-12-17T00:00:00Z",
+  "checkpoint_integrity": "NOT_ASSESSED",
+  "schema_compatibility": "NOT_ASSESSED",
+  "base_commit_status": "NOT_ASSESSED",
+  "runtime_drift": "UNKNOWN",
+  "side_effect_status": "UNKNOWN",
+  "permission_status": "REQUIRES_REVIEW",
+  "resource_admission": "NOT_ASSESSED",
+  "outcome": "REQUIRES_REVIEW",
+  "new_execution_instance_required": true,
+  "findings": [
+    "Synthetic fixture; no real checkpoint inspected."
+  ],
+  "schema_version": "0.1.0"
+}

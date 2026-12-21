@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.1.0",
+  "execution_instance_id": "exec-example-01",
+  "agent_id": "agent-example-01",
+  "predecessor_instance_id": null,
+  "successor_instance_ids": [],
+  "runtime": {
+    "provider": "example-provider",
+    "runtime_name": "example-runtime",
+    "runtime_version": "0.0.0",
+    "model_identifier": "example-model",
+    "adapter_version": "0.0.0"
+  },
+  "started_at": "2026-12-17T00:00:00Z",
+  "ended_at": null,
+  "state": "ACTIVE",
+  "task_refs": [
+    "task-example-01"
+  ],
+  "workspace_ref": "workspace-example-01",
+  "shutdown_confirmed": null
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/schemas/execution-instance.schema.json",
+  "title": "Zerg Execution Instance",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "execution_instance_id", "agent_id", "runtime", "started_at", "state"],
+  "properties": {
+    "schema_version": {"type": "string", "const": "0.1.0"},
+    "execution_instance_id": {"type": "string"},
+    "agent_id": {"type": "string"},
+    "predecessor_instance_id": {"type": ["string", "null"]},
+    "successor_instance_ids": {"type": "array", "items": {"type": "string"}},
+    "runtime": {"type": "object", "required": ["provider", "runtime_name", "runtime_version"], "properties": {"provider": {"type": "string"}, "runtime_name": {"type": "string"}, "runtime_version": {"type": "string"}, "model_identifier": {"type": ["string", "null"]}, "adapter_version": {"type": ["string", "null"]}}, "additionalProperties": false},
+    "started_at": {"type": "string", "format": "date-time"},
+    "ended_at": {"type": ["string", "null"], "format": "date-time"},
+    "state": {"enum": ["ACTIVE", "BLOCKED", "INTERRUPTED", "CHECKPOINTED", "RECOVERY_PENDING", "RETIRED"]},
+    "task_refs": {"type": "array", "items": {"type": "string"}},
+    "workspace_ref": {"type": ["string", "null"]},
+    "shutdown_confirmed": {"type": ["boolean", "null"]}
+  }
+}

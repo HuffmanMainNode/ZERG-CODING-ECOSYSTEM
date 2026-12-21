@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "Zerg Coding",
+  "repository": "ZERG-WORKER-KIT",
+  "canonical_url": "https://github.com/HuffmanMainNode/ZERG-WORKER-KIT",
+  "owner": "HuffmanMainNode",
+  "visibility": "public",
+  "role": "portable_worker_roles_and_skill_manifests",
+  "capability_status": "taxonomy_and_schema_foundation",
+  "summary": "Versioned, bounded specialist skill manifests for portable multi-agent execution.",
+  "provides": [
+    "skill_taxonomy",
+    "skill_manifest_schema",
+    "specialist_skill_definitions"
+  ],
+  "consumes": [
+    "task_contracts",
+    "runtime_capability_declarations",
+    "zcs_version"
+  ],
+  "related_repositories": [
+    {
+      "name": "ZERG-TASK-CONTRACTS",
+      "url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS"
+    },
+    {
+      "name": "ZERG-HIVE-CORE",
+      "url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE"
+    },
+    {
+      "name": "ZERG-OBSERVATORY",
+      "url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY"
+    }
+  ],
+  "invariants": [
+    "skills_are_bounded",
+    "prohibited_actions_explicit",
+    "prompt_is_not_security_boundary",
+    "skill_provenance_preserved"
+  ],
+  "agent_entrypoints": [
+    "README.md",
+    "AGENTS.md",
+    "llms.txt",
+    "docs/ARCHITECTURE.md"
+  ],
+  "status_vocabulary": [
+    "PROPOSED",
+    "SPECIFIED",
+    "IMPLEMENTED",
+    "TESTED",
+    "RELEASED"
+  ],
+  "notes": [
+    "This descriptor is descriptive metadata, not an authorization grant.",
+    "Actual implementation and test status must be verified from source and evidence."
+  ]
+}

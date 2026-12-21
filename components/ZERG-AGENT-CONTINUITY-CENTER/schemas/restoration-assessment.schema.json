@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agent Restoration Assessment",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "prior_execution_instance_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checkpoint_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assessed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "checkpoint_integrity": {
+      "enum": [
+        "VALID",
+        "INVALID",
+        "INCOMPLETE",
+        "NOT_ASSESSED"
+      ]
+    },
+    "schema_compatibility": {
+      "enum": [
+        "COMPATIBLE",
+        "MIGRATION_REQUIRED",
+        "INCOMPATIBLE",
+        "NOT_ASSESSED"
+      ]
+    },
+    "base_commit_status": {
+      "enum": [
+        "MATCH",
+        "DIVERGED",
+        "MISSING",
+        "NOT_ASSESSED"
+      ]
+    },
+    "runtime_drift": {
+      "enum": [
+        "NONE",
+        "MINOR",
+        "MAJOR",
+        "UNKNOWN"
+      ]
+    },
+    "side_effect_status": {
+      "enum": [
+        "NONE_KNOWN",
+        "RESOLVED",
+        "UNRESOLVED",
+        "UNKNOWN"
+      ]
+    },
+    "permission_status": {
+      "enum": [
+        "VALID",
+        "EXPIRED",
+        "REVOKED",
+        "REQUIRES_REVIEW"
+      ]
+    },
+    "resource_admission": {
+      "enum": [
+        "AVAILABLE",
+        "DEFERRED",
+        "DENIED",
+        "NOT_ASSESSED"
+      ]
+    },
+    "outcome": {
+      "enum": [
+        "READY",
+        "READY_WITH_WARNINGS",
+        "REQUIRES_REVIEW",
+        "NOT_RECOVERABLE"
+      ]
+    },
+    "new_execution_instance_required": {
+      "const": true
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "approver": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "const": "0.1.0"
+    }
+  },
+  "required": [
+    "schema_version",
+    "assessment_id",
+    "prior_execution_instance_id",
+    "checkpoint_id",
+    "assessed_at",
+    "checkpoint_integrity",
+    "schema_compatibility",
+    "base_commit_status",
+    "runtime_drift",
+    "side_effect_status",
+    "permission_status",
+    "resource_admission",
+    "outcome",
+    "new_execution_instance_required",
+    "findings"
+  ],
+  "$id": "https://raw.githubusercontent.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER/main/schemas/restoration-assessment.schema.json"
+}

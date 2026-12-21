@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "Zerg Coding",
+  "repository": "ZERG-AGENT-CONTINUITY-CENTER",
+  "canonical_url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER",
+  "owner": "HuffmanMainNode",
+  "visibility": "public",
+  "role": "agent_lifecycle_archive_recovery_and_retirement",
+  "capability_status": "specification_and_schema_foundation",
+  "summary": "Worker identity, execution lineage, checkpoint assessment, recovery reconstruction, retirement, and historical custody.",
+  "provides": [
+    "agent_record_schema",
+    "execution_instance_schema",
+    "checkpoint_schema",
+    "continuity_event_schema",
+    "recovery_assessment_model"
+  ],
+  "consumes": [
+    "task_and_handoff_records",
+    "runtime_events",
+    "workspace_snapshots",
+    "resource_history"
+  ],
+  "related_repositories": [
+    {
+      "name": "ZERG-CODING-STANDARD",
+      "url": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD"
+    },
+    {
+      "name": "ZERG-TASK-CONTRACTS",
+      "url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS"
+    },
+    {
+      "name": "ZERG-HIVE-CORE",
+      "url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE"
+    },
+    {
+      "name": "ZERG-OBSERVATORY",
+      "url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY"
+    },
+    {
+      "name": "ZERG-SAFE-WORKSPACES",
+      "url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES"
+    },
+    {
+      "name": "ZERG-RESOURCE-GOVERNOR",
+      "url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR"
+    }
+  ],
+  "invariants": [
+    "reconstruction_is_new_execution_instance",
+    "original_history_never_overwritten",
+    "missing_evidence_is_explicit",
+    "no_credentials_or_unnecessary_personal_data"
+  ],
+  "agent_entrypoints": [
+    "README.md",
+    "AGENTS.md",
+    "llms.txt",
+    "docs/ARCHITECTURE.md"
+  ],
+  "status_vocabulary": [
+    "PROPOSED",
+    "SPECIFIED",
+    "IMPLEMENTED",
+    "TESTED",
+    "RELEASED"
+  ],
+  "notes": [
+    "This descriptor is descriptive metadata, not an authorization grant.",
+    "Actual implementation and test status must be verified from source and evidence."
+  ]
+}

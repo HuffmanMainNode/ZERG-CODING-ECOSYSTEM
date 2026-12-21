@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "Zerg Coding",
+  "repository": "ZERG-CODING-STANDARD",
+  "canonical_url": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD",
+  "owner": "HuffmanMainNode",
+  "visibility": "public",
+  "role": "normative_engineering_specification",
+  "capability_status": "draft_specification_v0.1.0",
+  "summary": "Defines Zerg Coding, roles, lifecycle, normative controls, evidence states, and maturity descriptors.",
+  "provides": [
+    "terminology",
+    "lifecycle_requirements",
+    "control_domains",
+    "maturity_model",
+    "conformance_evidence_rules"
+  ],
+  "consumes": [
+    "implementation_feedback",
+    "security_reviews",
+    "compatibility_reports"
+  ],
+  "related_repositories": [
+    {
+      "name": "ZERG-CODING-MASTER",
+      "url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER"
+    },
+    {
+      "name": "ZERG-TASK-CONTRACTS",
+      "url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS"
+    },
+    {
+      "name": "ZERG-HIVE-CORE",
+      "url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE"
+    }
+  ],
+  "invariants": [
+    "workers_cannot_expand_authority",
+    "claims_are_not_proof",
+    "unknown_is_not_success",
+    "cancellation_is_explicit"
+  ],
+  "agent_entrypoints": [
+    "README.md",
+    "AGENTS.md",
+    "llms.txt",
+    "docs/ARCHITECTURE.md"
+  ],
+  "status_vocabulary": [
+    "PROPOSED",
+    "SPECIFIED",
+    "IMPLEMENTED",
+    "TESTED",
+    "RELEASED"
+  ],
+  "notes": [
+    "This descriptor is descriptive metadata, not an authorization grant.",
+    "Actual implementation and test status must be verified from source and evidence."
+  ]
+}

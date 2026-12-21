@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "Zerg Coding",
+  "repository": "ZERG-CODING-MASTER",
+  "canonical_url": "https://github.com/HuffmanMainNode/ZERG-CODING-MASTER",
+  "owner": "HuffmanMainNode",
+  "visibility": "public",
+  "role": "public_ecosystem_index_and_governance",
+  "capability_status": "documentation_and_architecture_foundation",
+  "summary": "Public doctrine, repository map, governance vocabulary, capability status, and cross-project navigation.",
+  "provides": [
+    "ecosystem_index",
+    "zcs_doctrine_summary",
+    "repository_relationships",
+    "capability_status_vocabulary"
+  ],
+  "consumes": [
+    "specialist_repository_metadata",
+    "published_specification_versions"
+  ],
+  "related_repositories": [
+    {
+      "name": "ZERG-CODING-STANDARD",
+      "url": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD"
+    },
+    {
+      "name": "ZERG-TASK-CONTRACTS",
+      "url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS"
+    },
+    {
+      "name": "ZERG-HIVE-CORE",
+      "url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE"
+    },
+    {
+      "name": "ZERG-WORKER-KIT",
+      "url": "https://github.com/HuffmanMainNode/ZERG-WORKER-KIT"
+    },
+    {
+      "name": "ZERG-OBSERVATORY",
+      "url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY"
+    },
+    {
+      "name": "ZERG-SAFE-WORKSPACES",
+      "url": "https://github.com/HuffmanMainNode/ZERG-SAFE-WORKSPACES"
+    },
+    {
+      "name": "ZERG-RESOURCE-GOVERNOR",
+      "url": "https://github.com/HuffmanMainNode/ZERG-RESOURCE-GOVERNOR"
+    },
+    {
+      "name": "ZERG-FEEDBACK-ENGINE",
+      "url": "https://github.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE"
+    },
+    {
+      "name": "ZERG-STUDIO",
+      "url": "https://github.com/HuffmanMainNode/ZERG-STUDIO"
+    },
+    {
+      "name": "ZERG-AGENT-CONTINUITY-CENTER",
+      "url": "https://github.com/HuffmanMainNode/ZERG-AGENT-CONTINUITY-CENTER"
+    },
+    {
+      "name": "XQC-ZERG-CODING-PROFILE",
+      "url": "https://github.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE"
+    }
+  ],
+  "invariants": [
+    "human_authority_explicit",
+    "private_master_not_public_dependency",
+    "claims_require_evidence",
+    "links_must_be_current"
+  ],
+  "agent_entrypoints": [
+    "README.md",
+    "AGENTS.md",
+    "llms.txt",
+    "docs/ARCHITECTURE.md"
+  ],
+  "status_vocabulary": [
+    "PROPOSED",
+    "SPECIFIED",
+    "IMPLEMENTED",
+    "TESTED",
+    "RELEASED"
+  ],
+  "notes": [
+    "This descriptor is descriptive metadata, not an authorization grant.",
+    "Actual implementation and test status must be verified from source and evidence."
+  ]
+}

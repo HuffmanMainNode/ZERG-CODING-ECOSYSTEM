@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public Workflow Research Evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "candidate_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publisher": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publication_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "timecode": {
+      "type": "string",
+      "minLength": 1
+    },
+    "transcript_origin": {
+      "enum": [
+        "ORIGINAL_CAPTIONS",
+        "MACHINE_TRANSCRIPT",
+        "SECONDARY_TRANSCRIPT",
+        "NONE"
+      ]
+    },
+    "evidence_class": {
+      "enum": [
+        "OBSERVED",
+        "REPORTED",
+        "INFERRED",
+        "PROPOSED"
+      ]
+    },
+    "observation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "alternative_interpretations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "engineering_implication": {
+      "type": "string",
+      "minLength": 1
+    },
+    "proposed_response": {
+      "type": "string",
+      "minLength": 1
+    },
+    "copyright_notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_history": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "schema_version": {
+      "const": "0.1.0"
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_id",
+    "candidate_id",
+    "source_url",
+    "source_title",
+    "retrieved_at",
+    "evidence_class",
+    "observation",
+    "confidence"
+  ],
+  "$id": "https://raw.githubusercontent.com/HuffmanMainNode/XQC-ZERG-CODING-PROFILE/main/schemas/research-evidence.schema.json"
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0.0",
+  "ecosystem": "Zerg Coding",
+  "repository": "ZERG-TASK-CONTRACTS",
+  "canonical_url": "https://github.com/HuffmanMainNode/ZERG-TASK-CONTRACTS",
+  "owner": "HuffmanMainNode",
+  "visibility": "public",
+  "role": "machine_readable_task_and_handoff_contracts",
+  "capability_status": "IMPLEMENTED",
+  "summary": "Versioned task and handoff schemas with an executable strict JSON Schema validator and deterministic write-conflict CLI.",
+  "provides": [
+    "task_contract_schema_v0_1",
+    "runtime_task_contract_schema_v0_2",
+    "handoff_schema",
+    "strict_json_schema_validator",
+    "zerg_contract_cli",
+    "deterministic_write_conflict_analysis",
+    "automated_unit_tests",
+    "verification_receipt_schema",
+    "verification_receipt_validation_cli"
+  ],
+  "test_evidence": {
+    "unit_tests": "17 passed in hosted GitHub Actions",
+    "hosted_ci": "passed",
+    "adversarial_integration_tests": "not_run",
+    "os_permission_enforcement": "not_implemented",
+    "verification_receipt_schema": "packaged and validated"
+  },
+  "consumes": [
+    "zcs_requirements",
+    "runtime_capability_declarations"
+  ],
+  "related_repositories": [
+    {
+      "name": "ZERG-CODING-STANDARD",
+      "url": "https://github.com/HuffmanMainNode/ZERG-CODING-STANDARD"
+    },
+    {
+      "name": "ZERG-HIVE-CORE",
+      "url": "https://github.com/HuffmanMainNode/ZERG-HIVE-CORE"
+    },
+    {
+      "name": "ZERG-WORKER-KIT",
+      "url": "https://github.com/HuffmanMainNode/ZERG-WORKER-KIT"
+    },
+    {
+      "name": "ZERG-OBSERVATORY",
+      "url": "https://github.com/HuffmanMainNode/ZERG-OBSERVATORY"
+    }
+  ],
+  "invariants": [
+    "deny_by_default",
+    "no_self_permission_escalation",
+    "schema_validation_is_not_runtime_enforcement",
+    "cancel_and_expiry_are_first_class"
+  ],
+  "agent_entrypoints": [
+    "README.md",
+    "AGENTS.md",
+    "llms.txt",
+    "docs/ARCHITECTURE.md"
+  ],
+  "status_vocabulary": [
+    "PROPOSED",
+    "SPECIFIED",
+    "IMPLEMENTED",
+    "TESTED",
+    "RELEASED"
+  ],
+  "notes": [
+    "This descriptor is descriptive metadata, not an authorization grant.",
+    "The CLI validates contracts and detects pre-dispatch path conflicts; it does not enforce OS permissions or verify task outcomes.",
+    "Do not claim TESTED or RELEASED until adversarial integration and release gates pass."
+  ]
+}

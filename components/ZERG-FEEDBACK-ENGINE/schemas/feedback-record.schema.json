@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Zerg Feedback Record",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "feedback_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_type": {
+      "enum": [
+        "TEXT",
+        "VOICE_TRANSCRIPT",
+        "IMAGE_ANNOTATION",
+        "VIDEO_SEGMENT",
+        "PLAYTEST",
+        "RUNTIME_ERROR",
+        "HUMAN_DECISION"
+      ]
+    },
+    "source_reference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "consent_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "build_or_commit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "observation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "interpretation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "reproduction_steps": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "affected_components": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "severity": {
+      "enum": [
+        "INFO",
+        "LOW",
+        "MEDIUM",
+        "HIGH",
+        "CRITICAL",
+        "UNASSESSED"
+      ]
+    },
+    "privacy_classification": {
+      "enum": [
+        "PUBLIC",
+        "INTERNAL",
+        "CONFIDENTIAL",
+        "RESTRICTED"
+      ]
+    },
+    "linked_task_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "disposition": {
+      "enum": [
+        "NEW",
+        "NEEDS_CLARIFICATION",
+        "ACCEPTED",
+        "REJECTED",
+        "DUPLICATE",
+        "RESOLVED"
+      ]
+    },
+    "verification_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "schema_version": {
+      "const": "0.1.0"
+    }
+  },
+  "required": [
+    "schema_version",
+    "feedback_id",
+    "project_id",
+    "source_type",
+    "captured_at",
+    "observation",
+    "interpretation",
+    "privacy_classification",
+    "disposition"
+  ],
+  "$id": "https://raw.githubusercontent.com/HuffmanMainNode/ZERG-FEEDBACK-ENGINE/main/schemas/feedback-record.schema.json"
+}
